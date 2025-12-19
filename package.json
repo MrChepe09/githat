@@ -15,6 +15,10 @@
     "developer-tools",
     "multi-account"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MrChepe09/githat.git"
+  },
   "preferGlobal": true,
   "author": "Bhupinder Singh <khanujabhupinder09@gmail.com>",
   "license": "MIT",
