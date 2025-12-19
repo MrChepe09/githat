@@ -1,0 +1,33 @@
+{
+  "name": "githat",
+  "version": "1.0.0",
+  "description": "Seamlessly manage multiple GitHub accounts on a single machine",
+  "bin": {
+    "githat": "./bin/githat.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "git",
+    "github",
+    "cli",
+    "developer-tools",
+    "multi-account"
+  ],
+  "preferGlobal": true,
+  "author": "Bhupinder Singh <khanujabhupinder09@gmail.com>",
+  "license": "MIT",
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
