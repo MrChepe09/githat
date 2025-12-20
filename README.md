@@ -1,8 +1,9 @@
 # 🎩 GitHat
 
-> switch your git hats — Seamlessly manage **multiple GitHub accounts** on a single machine — **without SSH**, **without credential conflicts**, and **without leaking tokens**.
+> Switch your Git Hats
 
 GitHat is a lightweight CLI tool that lets you **bind GitHub accounts per repository** and run Git commands securely using **HTTPS + encrypted tokens**.
+Seamlessly manage **multiple GitHub accounts** on a single machine — **without SSH**, **without credential conflicts**, and **without leaking tokens**.
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "name": "githat",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Seamlessly manage multiple GitHub accounts on a single machine",
   "bin": {
     "githat": "./bin/githat.js"
